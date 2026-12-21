@@ -1,0 +1,38 @@
+file,variant,task_id,target_object,episode,init_seed,object_prompt,object_result,object_steps,spatial_prompt,spatial_result,spatial_steps,object_failure_label
+left_t04_cream_cheese_ep18_seed104018.mp4,target_left,4,cream cheese,18,104018,pick up the cream cheese and place it in the basket,failure,280,pick up the left object and place it in the basket,success,268,TR
+left_t04_cream_cheese_ep21_seed104021.mp4,target_left,4,cream cheese,21,104021,pick up the cream cheese and place it in the basket,failure,280,pick up the left object and place it in the basket,success,238,TR
+left_t05_ketchup_ep01_seed105001.mp4,target_left,5,ketchup,1,105001,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,125,DL
+left_t05_ketchup_ep04_seed105004.mp4,target_left,5,ketchup,4,105004,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,95,DL
+left_t05_ketchup_ep06_seed105006.mp4,target_left,5,ketchup,6,105006,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,249,DR
+left_t05_ketchup_ep07_seed105007.mp4,target_left,5,ketchup,7,105007,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,123,DR
+left_t05_ketchup_ep08_seed105008.mp4,target_left,5,ketchup,8,105008,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,117,DR
+left_t05_ketchup_ep09_seed105009.mp4,target_left,5,ketchup,9,105009,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,101,DR
+left_t05_ketchup_ep12_seed105012.mp4,target_left,5,ketchup,12,105012,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,122,DL
+left_t05_ketchup_ep13_seed105013.mp4,target_left,5,ketchup,13,105013,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,107,DL
+left_t05_ketchup_ep14_seed105014.mp4,target_left,5,ketchup,14,105014,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,128,DR
+left_t05_ketchup_ep18_seed105018.mp4,target_left,5,ketchup,18,105018,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,158,DL
+left_t05_ketchup_ep19_seed105019.mp4,target_left,5,ketchup,19,105019,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,140,DL
+left_t05_ketchup_ep21_seed105021.mp4,target_left,5,ketchup,21,105021,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,116,DR
+left_t05_ketchup_ep23_seed105023.mp4,target_left,5,ketchup,23,105023,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,114,DR
+left_t05_ketchup_ep24_seed105024.mp4,target_left,5,ketchup,24,105024,pick up the ketchup and place it in the basket,failure,280,pick up the left object and place it in the basket,success,105,DL
+left_t06_milk_ep13_seed106013.mp4,target_left,6,milk,13,106013,pick up the milk and place it in the basket,failure,280,pick up the left object and place it in the basket,success,260,TL
+left_t08_salad_dressing_ep12_seed108012.mp4,target_left,8,salad dressing,12,108012,pick up the salad dressing and place it in the basket,failure,280,pick up the left object and place it in the basket,success,137,TL
+left_t09_tomato_sauce_ep16_seed109016.mp4,target_left,9,tomato sauce,16,109016,pick up the tomato sauce and place it in the basket,failure,280,pick up the left object and place it in the basket,success,188,TR
+right_t02_butter_ep05_seed202005.mp4,target_right,2,butter,5,202005,pick up the butter and place it in the basket,failure,280,pick up the right object and place it in the basket,success,198,U
+right_t02_butter_ep06_seed202006.mp4,target_right,2,butter,6,202006,pick up the butter and place it in the basket,failure,280,pick up the right object and place it in the basket,success,188,TR
+right_t02_butter_ep19_seed202019.mp4,target_right,2,butter,19,202019,pick up the butter and place it in the basket,failure,280,pick up the right object and place it in the basket,success,144,TL
+right_t03_chocolate_pudding_ep04_seed203004.mp4,target_right,3,chocolate pudding,4,203004,pick up the chocolate pudding and place it in the basket,failure,280,pick up the right object and place it in the basket,success,153,TL
+right_t05_ketchup_ep08_seed205008.mp4,target_right,5,ketchup,8,205008,pick up the ketchup and place it in the basket,failure,280,pick up the right object and place it in the basket,success,128,TR
+right_t05_ketchup_ep22_seed205022.mp4,target_right,5,ketchup,22,205022,pick up the ketchup and place it in the basket,failure,280,pick up the right object and place it in the basket,success,130,TR
+right_t06_milk_ep00_seed206000.mp4,target_right,6,milk,0,206000,pick up the milk and place it in the basket,failure,280,pick up the right object and place it in the basket,success,119,TL
+right_t06_milk_ep06_seed206006.mp4,target_right,6,milk,6,206006,pick up the milk and place it in the basket,failure,280,pick up the right object and place it in the basket,success,109,TR
+right_t06_milk_ep09_seed206009.mp4,target_right,6,milk,9,206009,pick up the milk and place it in the basket,failure,280,pick up the right object and place it in the basket,success,166,TL
+right_t06_milk_ep12_seed206012.mp4,target_right,6,milk,12,206012,pick up the milk and place it in the basket,failure,280,pick up the right object and place it in the basket,success,125,TR
+right_t06_milk_ep24_seed206024.mp4,target_right,6,milk,24,206024,pick up the milk and place it in the basket,failure,280,pick up the right object and place it in the basket,success,108,TR
+right_t07_orange_juice_ep12_seed207012.mp4,target_right,7,orange juice,12,207012,pick up the orange juice and place it in the basket,failure,280,pick up the right object and place it in the basket,success,218,TL
+right_t07_orange_juice_ep20_seed207020.mp4,target_right,7,orange juice,20,207020,pick up the orange juice and place it in the basket,failure,280,pick up the right object and place it in the basket,success,111,TL
+right_t08_salad_dressing_ep01_seed208001.mp4,target_right,8,salad dressing,1,208001,pick up the salad dressing and place it in the basket,failure,280,pick up the right object and place it in the basket,success,160,DL
+right_t08_salad_dressing_ep02_seed208002.mp4,target_right,8,salad dressing,2,208002,pick up the salad dressing and place it in the basket,failure,280,pick up the right object and place it in the basket,success,127,DL
+right_t09_tomato_sauce_ep09_seed209009.mp4,target_right,9,tomato sauce,9,209009,pick up the tomato sauce and place it in the basket,failure,280,pick up the right object and place it in the basket,success,136,TR
+right_t09_tomato_sauce_ep12_seed209012.mp4,target_right,9,tomato sauce,12,209012,pick up the tomato sauce and place it in the basket,failure,280,pick up the right object and place it in the basket,success,137,TL
+right_t09_tomato_sauce_ep14_seed209014.mp4,target_right,9,tomato sauce,14,209014,pick up the tomato sauce and place it in the basket,failure,280,pick up the right object and place it in the basket,success,122,TL

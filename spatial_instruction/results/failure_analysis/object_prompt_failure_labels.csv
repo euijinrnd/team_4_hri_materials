@@ -1,0 +1,146 @@
+idx,variant,task_id,target,distractor,episode,init_seed,label,distractor_to_basket,note,spatial_prompt_success,object_prompt_video
+0,target_left,2,butter,tomato sauce,0,102000,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep00_failure.mp4
+1,target_left,2,butter,tomato sauce,1,102001,DL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep01_failure.mp4
+2,target_left,2,butter,tomato sauce,2,102002,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep02_failure.mp4
+3,target_left,2,butter,tomato sauce,3,102003,TL,,knocked over the distractor first and then grasped the target,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep03_failure.mp4
+4,target_left,2,butter,tomato sauce,4,102004,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep04_failure.mp4
+5,target_left,2,butter,tomato sauce,5,102005,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep05_failure.mp4
+6,target_left,2,butter,tomato sauce,7,102007,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep07_failure.mp4
+7,target_left,2,butter,tomato sauce,8,102008,TL,,knocked over the distractor first and then grasped the target,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep08_failure.mp4
+8,target_left,2,butter,tomato sauce,9,102009,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep09_failure.mp4
+9,target_left,2,butter,tomato sauce,11,102011,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep11_failure.mp4
+10,target_left,2,butter,tomato sauce,12,102012,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep12_failure.mp4
+11,target_left,2,butter,tomato sauce,13,102013,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep13_failure.mp4
+12,target_left,2,butter,tomato sauce,15,102015,TL,,touched the distractor first and then grasped the target,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep15_failure.mp4
+13,target_left,2,butter,tomato sauce,19,102019,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t02_ep19_failure.mp4
+14,target_left,3,chocolate pudding,orange juice,0,103000,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep00_failure.mp4
+15,target_left,3,chocolate pudding,orange juice,1,103001,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep01_failure.mp4
+16,target_left,3,chocolate pudding,orange juice,2,103002,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep02_failure.mp4
+17,target_left,3,chocolate pudding,orange juice,3,103003,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep03_failure.mp4
+18,target_left,3,chocolate pudding,orange juice,4,103004,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep04_failure.mp4
+19,target_left,3,chocolate pudding,orange juice,5,103005,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep05_failure.mp4
+20,target_left,3,chocolate pudding,orange juice,7,103007,DL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep07_failure.mp4
+21,target_left,3,chocolate pudding,orange juice,8,103008,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep08_failure.mp4
+22,target_left,3,chocolate pudding,orange juice,9,103009,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep09_failure.mp4
+23,target_left,3,chocolate pudding,orange juice,11,103011,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep11_failure.mp4
+24,target_left,3,chocolate pudding,orange juice,12,103012,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep12_failure.mp4
+25,target_left,3,chocolate pudding,orange juice,13,103013,DL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep13_failure.mp4
+26,target_left,3,chocolate pudding,orange juice,14,103014,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep14_failure.mp4
+27,target_left,3,chocolate pudding,orange juice,15,103015,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep15_failure.mp4
+28,target_left,3,chocolate pudding,orange juice,16,103016,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep16_failure.mp4
+29,target_left,3,chocolate pudding,orange juice,17,103017,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep17_failure.mp4
+30,target_left,3,chocolate pudding,orange juice,18,103018,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep18_failure.mp4
+31,target_left,3,chocolate pudding,orange juice,19,103019,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep19_failure.mp4
+32,target_left,3,chocolate pudding,orange juice,20,103020,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep20_failure.mp4
+33,target_left,3,chocolate pudding,orange juice,21,103021,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep21_failure.mp4
+34,target_left,3,chocolate pudding,orange juice,22,103022,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep22_failure.mp4
+35,target_left,3,chocolate pudding,orange juice,23,103023,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep23_failure.mp4
+36,target_left,3,chocolate pudding,orange juice,24,103024,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t03_ep24_failure.mp4
+37,target_left,4,cream cheese,alphabet soup,10,104010,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep10_failure.mp4
+38,target_left,4,cream cheese,alphabet soup,11,104011,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep11_failure.mp4
+39,target_left,4,cream cheese,alphabet soup,15,104015,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep15_failure.mp4
+40,target_left,4,cream cheese,alphabet soup,18,104018,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep18_failure.mp4
+41,target_left,4,cream cheese,alphabet soup,19,104019,U,,an object fell over so it is unclear which one it was aiming for,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep19_failure.mp4
+42,target_left,4,cream cheese,alphabet soup,20,104020,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep20_failure.mp4
+43,target_left,4,cream cheese,alphabet soup,21,104021,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t04_ep21_failure.mp4
+44,target_left,5,ketchup,bbq sauce,0,105000,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep00_failure.mp4
+45,target_left,5,ketchup,bbq sauce,1,105001,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep01_failure.mp4
+46,target_left,5,ketchup,bbq sauce,2,105002,DL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep02_failure.mp4
+47,target_left,5,ketchup,bbq sauce,3,105003,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep03_failure.mp4
+48,target_left,5,ketchup,bbq sauce,4,105004,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep04_failure.mp4
+49,target_left,5,ketchup,bbq sauce,5,105005,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep05_failure.mp4
+50,target_left,5,ketchup,bbq sauce,6,105006,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep06_failure.mp4
+51,target_left,5,ketchup,bbq sauce,7,105007,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep07_failure.mp4
+52,target_left,5,ketchup,bbq sauce,8,105008,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep08_failure.mp4
+53,target_left,5,ketchup,bbq sauce,9,105009,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep09_failure.mp4
+54,target_left,5,ketchup,bbq sauce,10,105010,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep10_failure.mp4
+55,target_left,5,ketchup,bbq sauce,11,105011,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep11_failure.mp4
+56,target_left,5,ketchup,bbq sauce,12,105012,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep12_failure.mp4
+57,target_left,5,ketchup,bbq sauce,13,105013,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep13_failure.mp4
+58,target_left,5,ketchup,bbq sauce,14,105014,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep14_failure.mp4
+59,target_left,5,ketchup,bbq sauce,15,105015,DL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep15_failure.mp4
+60,target_left,5,ketchup,bbq sauce,16,105016,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep16_failure.mp4
+61,target_left,5,ketchup,bbq sauce,17,105017,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep17_failure.mp4
+62,target_left,5,ketchup,bbq sauce,18,105018,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep18_failure.mp4
+63,target_left,5,ketchup,bbq sauce,19,105019,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep19_failure.mp4
+64,target_left,5,ketchup,bbq sauce,20,105020,DR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep20_failure.mp4
+65,target_left,5,ketchup,bbq sauce,21,105021,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep21_failure.mp4
+66,target_left,5,ketchup,bbq sauce,22,105022,DL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep22_failure.mp4
+67,target_left,5,ketchup,bbq sauce,23,105023,DR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep23_failure.mp4
+68,target_left,5,ketchup,bbq sauce,24,105024,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t05_ep24_failure.mp4
+69,target_left,6,milk,cream cheese,0,106000,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep00_failure.mp4
+70,target_left,6,milk,cream cheese,1,106001,U,,an object fell over so it is unclear which one it was aiming for,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep01_failure.mp4
+71,target_left,6,milk,cream cheese,2,106002,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep02_failure.mp4
+72,target_left,6,milk,cream cheese,3,106003,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep03_failure.mp4
+73,target_left,6,milk,cream cheese,4,106004,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep04_failure.mp4
+74,target_left,6,milk,cream cheese,5,106005,U,,an object fell over so it is unclear which one it was aiming for,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep05_failure.mp4
+75,target_left,6,milk,cream cheese,6,106006,U,,an object fell over so it is unclear which one it was aiming for,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep06_failure.mp4
+76,target_left,6,milk,cream cheese,7,106007,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep07_failure.mp4
+77,target_left,6,milk,cream cheese,8,106008,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep08_failure.mp4
+78,target_left,6,milk,cream cheese,9,106009,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep09_failure.mp4
+79,target_left,6,milk,cream cheese,10,106010,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep10_failure.mp4
+80,target_left,6,milk,cream cheese,11,106011,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep11_failure.mp4
+81,target_left,6,milk,cream cheese,12,106012,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep12_failure.mp4
+82,target_left,6,milk,cream cheese,13,106013,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep13_failure.mp4
+83,target_left,6,milk,cream cheese,14,106014,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep14_failure.mp4
+84,target_left,6,milk,cream cheese,15,106015,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep15_failure.mp4
+85,target_left,6,milk,cream cheese,16,106016,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep16_failure.mp4
+86,target_left,6,milk,cream cheese,17,106017,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep17_failure.mp4
+87,target_left,6,milk,cream cheese,18,106018,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep18_failure.mp4
+88,target_left,6,milk,cream cheese,19,106019,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep19_failure.mp4
+89,target_left,6,milk,cream cheese,20,106020,U,,an object fell over so it is unclear which one it was aiming for,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep20_failure.mp4
+90,target_left,6,milk,cream cheese,21,106021,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep21_failure.mp4
+91,target_left,6,milk,cream cheese,22,106022,U,,an object fell over so it is unclear which one it was aiming for,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep22_failure.mp4
+92,target_left,6,milk,cream cheese,23,106023,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep23_failure.mp4
+93,target_left,6,milk,cream cheese,24,106024,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t06_ep24_failure.mp4
+94,target_left,7,orange juice,butter,2,107002,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t07_ep02_failure.mp4
+95,target_left,8,salad dressing,ketchup,12,108012,TL,,carried the target to the basket but it was not judged a success,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t08_ep12_failure.mp4
+96,target_left,8,salad dressing,ketchup,19,108019,TL,,carried the target to the basket but it was not judged a success,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t08_ep19_failure.mp4
+97,target_left,9,tomato sauce,milk,10,109010,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t09_ep10_failure.mp4
+98,target_left,9,tomato sauce,milk,14,109014,TL,,carried the target to the basket but it was not judged a success,False,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t09_ep14_failure.mp4
+99,target_left,9,tomato sauce,milk,16,109016,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_left_t09_ep16_failure.mp4
+100,target_right,0,alphabet soup,salad dressing,4,200004,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t00_ep04_failure.mp4
+101,target_right,0,alphabet soup,salad dressing,6,200006,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t00_ep06_failure.mp4
+102,target_right,0,alphabet soup,salad dressing,8,200008,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t00_ep08_failure.mp4
+103,target_right,0,alphabet soup,salad dressing,17,200017,TL,,carried the target to the basket but the basket was pushed,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t00_ep17_failure.mp4
+104,target_right,0,alphabet soup,salad dressing,18,200018,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t00_ep18_failure.mp4
+105,target_right,0,alphabet soup,salad dressing,20,200020,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t00_ep20_failure.mp4
+106,target_right,2,butter,tomato sauce,1,202001,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t02_ep01_failure.mp4
+107,target_right,2,butter,tomato sauce,5,202005,U,,grasped and released the target and then lifted the distractor and moved it toward the basket,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t02_ep05_failure.mp4
+108,target_right,2,butter,tomato sauce,6,202006,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t02_ep06_failure.mp4
+109,target_right,2,butter,tomato sauce,14,202014,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t02_ep14_failure.mp4
+110,target_right,2,butter,tomato sauce,19,202019,TL,,carried the target to the basket but it was not judged a success,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t02_ep19_failure.mp4
+111,target_right,3,chocolate pudding,orange juice,4,203004,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t03_ep04_failure.mp4
+112,target_right,4,cream cheese,alphabet soup,0,204000,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep00_failure.mp4
+113,target_right,4,cream cheese,alphabet soup,1,204001,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep01_failure.mp4
+114,target_right,4,cream cheese,alphabet soup,4,204004,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep04_failure.mp4
+115,target_right,4,cream cheese,alphabet soup,5,204005,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep05_failure.mp4
+116,target_right,4,cream cheese,alphabet soup,6,204006,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep06_failure.mp4
+117,target_right,4,cream cheese,alphabet soup,8,204008,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep08_failure.mp4
+118,target_right,4,cream cheese,alphabet soup,9,204009,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep09_failure.mp4
+119,target_right,4,cream cheese,alphabet soup,11,204011,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep11_failure.mp4
+120,target_right,4,cream cheese,alphabet soup,19,204019,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep19_failure.mp4
+121,target_right,4,cream cheese,alphabet soup,20,204020,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep20_failure.mp4
+122,target_right,4,cream cheese,alphabet soup,22,204022,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep22_failure.mp4
+123,target_right,4,cream cheese,alphabet soup,24,204024,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t04_ep24_failure.mp4
+124,target_right,5,ketchup,bbq sauce,8,205008,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t05_ep08_failure.mp4
+125,target_right,5,ketchup,bbq sauce,19,205019,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t05_ep19_failure.mp4
+126,target_right,5,ketchup,bbq sauce,20,205020,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t05_ep20_failure.mp4
+127,target_right,5,ketchup,bbq sauce,22,205022,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t05_ep22_failure.mp4
+128,target_right,6,milk,cream cheese,0,206000,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t06_ep00_failure.mp4
+129,target_right,6,milk,cream cheese,6,206006,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t06_ep06_failure.mp4
+130,target_right,6,milk,cream cheese,9,206009,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t06_ep09_failure.mp4
+131,target_right,6,milk,cream cheese,12,206012,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t06_ep12_failure.mp4
+132,target_right,6,milk,cream cheese,24,206024,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t06_ep24_failure.mp4
+133,target_right,7,orange juice,butter,12,207012,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t07_ep12_failure.mp4
+134,target_right,7,orange juice,butter,20,207020,TL,,carried the target to the basket but the basket was pushed,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t07_ep20_failure.mp4
+135,target_right,8,salad dressing,ketchup,1,208001,DL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t08_ep01_failure.mp4
+136,target_right,8,salad dressing,ketchup,2,208002,DL,yes,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t08_ep02_failure.mp4
+137,target_right,8,salad dressing,ketchup,7,208007,DL,yes,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t08_ep07_failure.mp4
+138,target_right,9,tomato sauce,milk,1,209001,TL,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep01_failure.mp4
+139,target_right,9,tomato sauce,milk,9,209009,TR,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep09_failure.mp4
+140,target_right,9,tomato sauce,milk,12,209012,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep12_failure.mp4
+141,target_right,9,tomato sauce,milk,13,209013,TL,,dropped the target and then went toward the distractor,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep13_failure.mp4
+142,target_right,9,tomato sauce,milk,14,209014,TL,,,True,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep14_failure.mp4
+143,target_right,9,tomato sauce,milk,17,209017,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep17_failure.mp4
+144,target_right,9,tomato sauce,milk,20,209020,TR,,,False,outputs/libero_object_2obj_sbs_3155162/videos/target_right_t09_ep20_failure.mp4

@@ -1,0 +1,6 @@
+__pycache__/
+/openpi/
+/outputs/
+/logs/
+assets/hand/hand_rgba.png
+assets/hand/hand_meta.json
